@@ -6,6 +6,7 @@ import { SITE_CONTENT } from '@/lib/content';
 import { MediaImage } from './MediaImage';
 import { ClosingCTA } from './ClosingCTA';
 import { AfromontaneMap } from './AfromontaneMap';
+import { PARTNER_LOGOS } from '@/lib/partner-logos';
 import { ValueChainBlueprint } from './ValueChainBlueprint';
 import { ProjectSpotlightDeck } from './ProjectSpotlightDeck';
 import { ApproachScrollDeck } from './ApproachScrollDeck';
@@ -309,7 +310,21 @@ export function HomeView() {
                 className="partner-tile"
                 style={{ padding: '22px 18px', borderRight: '1px solid var(--rule)', borderBottom: '1px solid var(--rule)', display: 'flex', flexDirection: 'column', justifyContent: 'space-between', gap: '10px' }}
               >
-                <div style={{ fontSize: '14.5px', fontWeight: 500, letterSpacing: '-0.01em' }}>{p.name}</div>
+                {PARTNER_LOGOS[p.name] ? (
+                  <div style={{ height: '64px', display: 'flex', alignItems: 'center' }}>
+                    <img
+                      src={PARTNER_LOGOS[p.name].src}
+                      alt={p.name}
+                      width={PARTNER_LOGOS[p.name].w}
+                      height={PARTNER_LOGOS[p.name].h}
+                      loading="lazy"
+                      decoding="async"
+                      style={{ maxHeight: '52px', maxWidth: '100%', width: 'auto', height: 'auto', objectFit: 'contain' }}
+                    />
+                  </div>
+                ) : (
+                  <div style={{ minHeight: '64px', display: 'flex', alignItems: 'center', fontSize: '14.5px', fontWeight: 500, letterSpacing: '-0.01em' }}>{p.name}</div>
+                )}
                 <div className="font-mono-label" style={{ fontSize: '9px', color: 'var(--umber)' }}>{p.cat}</div>
               </div>
             ))}
