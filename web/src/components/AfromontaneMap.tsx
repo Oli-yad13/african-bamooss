@@ -33,8 +33,8 @@ const NODES: CorridorNode[] = [
     status: 'Active Hub',
     metric: 'Since 2012 · Pilot plant 2013',
     detail: 'Headquarters, R&D origin, and host city for the Bamboo Cloud Pavilion at COP32 (8–19 November 2027).',
-    image: '/images/photos/kiln-group.webp',
-    imageAlt: 'The African Bamboo team around a biochar retort',
+    image: '/images/photos/pavilion-hero.webp',
+    imageAlt: 'Model of the bamboo pavilion designed for COP 32',
     linkedHref: '/cop-32',
     linkedLabel: 'Explore COP32 Pavilion →'
   },
@@ -48,8 +48,8 @@ const NODES: CorridorNode[] = [
     status: 'Active Hub',
     metric: '~8,000 farmers · 70 cooperatives',
     detail: 'Community-led agroforestry integrating native highland bamboo and indigenous trees on smallholder plots (~0.5 ha avg). Standard: Verra VM0047 (ARR).',
-    image: '/images/photos/grove-slope.webp',
-    imageAlt: 'A stand of highland bamboo above a green slope',
+    image: '/images/photos/sidama-farmers.webp',
+    imageAlt: 'Farmers from Sidama at a community meeting',
     linkedHref: '/solutions/1',
     linkedLabel: 'See Solution 01 →'
   },
@@ -78,8 +78,8 @@ const NODES: CorridorNode[] = [
     status: 'Regional Corridor',
     metric: 'Expansion corridor',
     detail: 'Part of the 4.2M ha Eastern Afromontane Arc range. Includes RVO SBIR Affordable Bamboo Housing Project engagement.',
-    image: '/images/photos/woman-shawl.webp',
-    imageAlt: 'A woman in a white shawl walking through bamboo',
+    image: '/images/photos/women-splitting-culms.webp',
+    imageAlt: 'Women splitting bamboo culms into strips',
     linkedHref: '/our-projects',
     linkedLabel: 'View our projects →'
   },
