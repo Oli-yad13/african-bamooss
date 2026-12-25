@@ -33,8 +33,8 @@ const NODES: CorridorNode[] = [
     status: 'Active Hub',
     metric: 'Since 2012 · Pilot plant 2013',
     detail: 'Headquarters, R&D origin, and host city for the Bamboo Cloud Pavilion at COP32 (8–19 November 2027).',
-    image: 'https://images.unsplash.com/photo-1637594976068-5eed79a13212?auto=format&fit=crop&w=1000&q=78',
-    imageAlt: 'Ethiopian highlands escarpment near Addis Ababa',
+    image: '/images/photos/kiln-group.webp',
+    imageAlt: 'The African Bamboo team around a biochar retort',
     linkedHref: '/cop-32',
     linkedLabel: 'Explore COP32 Pavilion →'
   },
@@ -48,8 +48,8 @@ const NODES: CorridorNode[] = [
     status: 'Active Hub',
     metric: '~8,000 farmers · 70 cooperatives',
     detail: 'Community-led agroforestry integrating native highland bamboo and indigenous trees on smallholder plots (~0.5 ha avg). Standard: Verra VM0047 (ARR).',
-    image: 'https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=1000&q=78',
-    imageAlt: 'Terraced green agroforestry landscape in Oromia and Sidama',
+    image: '/images/photos/grove-slope.webp',
+    imageAlt: 'A stand of highland bamboo above a green slope',
     linkedHref: '/solutions/1',
     linkedLabel: 'See Solution 01 →'
   },
@@ -63,8 +63,8 @@ const NODES: CorridorNode[] = [
     status: 'Manufacturing',
     metric: '2× press output · −50% energy',
     detail: 'Industrial scrimber bio-composite manufacturing platform and closed-loop retort biochar pyrolysis for acidic highland soils (Isometric registry).',
-    image: 'https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=1000&q=78',
-    imageAlt: 'Engineered natural fiber and bamboo processing workshop',
+    image: '/images/photos/boards-hands.webp',
+    imageAlt: 'Hands holding two finished bamboo boards',
     linkedHref: '/solutions/3',
     linkedLabel: 'See Solution 03 →'
   },
@@ -78,8 +78,8 @@ const NODES: CorridorNode[] = [
     status: 'Regional Corridor',
     metric: 'Expansion corridor',
     detail: 'Part of the 4.2M ha Eastern Afromontane Arc range. Includes RVO SBIR Affordable Bamboo Housing Project engagement.',
-    image: 'https://images.unsplash.com/photo-1590586186864-6ca0cff58786?auto=format&fit=crop&w=1000&q=78',
-    imageAlt: 'Dense green East African highland bamboo forest',
+    image: '/images/photos/woman-shawl.webp',
+    imageAlt: 'A woman in a white shawl walking through bamboo',
     linkedHref: '/our-projects',
     linkedLabel: 'View our projects →'
   },
@@ -93,8 +93,8 @@ const NODES: CorridorNode[] = [
     status: 'Regional Corridor',
     metric: 'Expansion corridor',
     detail: 'Highland bamboo landscape corridor targeted for cross-border agroforestry, cooperative replication, and market linkage.',
-    image: 'https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1000&q=78',
-    imageAlt: 'Fertile highland soil and young green seedlings',
+    image: '/images/photos/ridges-clouds.webp',
+    imageAlt: 'Forested highland ridges under low cloud',
     linkedHref: '/about-us',
     linkedLabel: 'Read our story →'
   },
@@ -108,8 +108,8 @@ const NODES: CorridorNode[] = [
     status: 'Regional Corridor',
     metric: 'Expansion corridor',
     detail: 'Southern anchor of the Eastern Afromontane biodiversity hotspot, scaling restorative bamboo value chains beyond Ethiopia.',
-    image: 'https://images.unsplash.com/photo-1610824224972-db9878a2fe2c?auto=format&fit=crop&w=1000&q=78',
-    imageAlt: 'Natural highland bamboo and timber grain texture',
+    image: '/images/photos/farmer-cap.webp',
+    imageAlt: 'A farmer in an African Bamboo shirt standing among bamboo culms',
     linkedHref: '/about-us',
     linkedLabel: 'Read our story →'
   }
